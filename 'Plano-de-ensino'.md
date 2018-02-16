@@ -28,11 +28,13 @@ Terceira Aula:
    ordered_set(não é da STL, mas funfa no cf)
    mostrar como remove elementos pelos iterators
    mencionar set/map multi
+
 Quarta aula:
    Prefix sum e delta encoding(karen and coffee, nao sei oq mirai stones)
    
 Quinta aula:
    Decomposição em raiz (vários exemplos)
+
 Sexta aula:
    Segment Tree
    Exemplos de uso
@@ -48,8 +50,11 @@ Sétima aula:
 Oitava aula:
    Como implementar upper e lower_bound(recursivamente)
    Busca binária em funções(vários exemplos)
+
+
 Nona aula:
-   Busca binária na resposta(vários exemplos, inclusive float)      
+   Busca binária na resposta(vários exemplos, inclusive float)   
+   
 Décima aula:
    Conceitos de grafo
     grafo simples
@@ -61,6 +66,7 @@ Décima aula:
     DAG
     bipartido
     grid
+
 Décima primeira aula:
     Representação de grafo 
     DFS (encontrar componentes)
@@ -77,6 +83,7 @@ Décima quarta aula:
     troco guloso falha
     arvore de recursao do fibonacci
     DP do troco
+
 Décima quinta aula:
     DPs como DAGs repetindo o exemplo do troco
     knapsack 0-1
